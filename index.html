@@ -74,10 +74,10 @@
     keys[e.code] = true;
     if (gameOver) resetGame();
   });
-    window.addEventListener('mousedown', (e) => {
+ /*   window.addEventListener('mousedown', (e) => {
     keys[e.code] = true;
     if (gameOver) resetGame();
-  });
+  });*/
   window.addEventListener('keyup', (e) => keys[e.code] = false);
   
   mouseDownForPlayer();
